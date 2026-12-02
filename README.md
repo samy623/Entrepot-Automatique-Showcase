@@ -1,5 +1,7 @@
 # Entrepôt automatisé
 
+*[English version](https://github.com/samy623/Automated-Warehouse-Showcase)*
+
 Simulation en C++ d'une flotte de robots autonomes qui se déplacent dans un entrepôt dynamique. Projet réalisé dans un cours de l'Université Laval.
 
 > Le code source a été produit dans un cadre académique et reste privé. Ce dépôt présente le problème, l'approche et les notions mises en œuvre.
